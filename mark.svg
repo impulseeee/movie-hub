@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 60 48">
+  <defs>
+    <linearGradient id="gold" x2="0" y2="1"><stop stop-color="#ffe154"/><stop offset="1" stop-color="#ffab00"/></linearGradient>
+    <g id="film">
+      <path d="M3 4Q3 1 6 3L39 23Q41 24 39 25L6 45Q3 47 3 44Z" fill="url(#gold)" stroke="#ffc119" stroke-width="2.6" stroke-linejoin="round"/>
+      <path d="M5 6V42L35 24" fill="none" stroke="#141416" stroke-width="2.8" stroke-linecap="round" stroke-dasharray="1.5 4.1"/>
+    </g>
+  </defs>
+  <use href="#film" x="18"/>
+  <path d="M3 1L42 24L3 47" stroke="#0b0c0e" stroke-width="5"/>
+  <use href="#film"/>
+</svg>
